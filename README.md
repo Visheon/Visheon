@@ -7,8 +7,7 @@ I'm heading into my second year after achieving a **First Class** in my first ye
 ## Currently working on
 
 - **LeetCode** — solving problems regularly to improve my understanding of data structures, algorithms, and problem solving.
-- **Machine Learning** — working through Google's machine learning material and building a stronger foundation in the subject.
-- **Revive** — developing a calorie-tracking app focused on making nutrition tracking simple and practical.
+- **Fleet Fuel Finder** — attempting to create a fuel predictor with a partner for general UK fuel prices, and later a cost-journey predictor.
 
 ## Interests
 
